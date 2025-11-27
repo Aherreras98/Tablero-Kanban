@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablero Kanban</title>
+    <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="tablero">
+        <div class="columna">
+            <h3>Todo</h3>
+            <div class="lista-tareas"></div>
+            
+            <button class="btn-mostrar-form">+ Añade una tarjeta</button>
+            <div class="formulario" hidden>
+                <textarea placeholder="Introduce un título"></textarea>
+                <div class="acciones">
+                    <button class="btn-agregar">Añadir tarjeta</button>
+                    <span class="btn-cerrar">X</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="columna">
+            <h3>Doing</h3>
+            <div class="lista-tareas"></div>
+            
+            <button class="btn-mostrar-form">+ Añade una tarjeta</button>
+            <div class="formulario" hidden>
+                <textarea placeholder="Introduce un título"></textarea>
+                <div class="acciones">
+                    <button class="btn-agregar">Añadir tarjeta</button>
+                    <span class="btn-cerrar">X</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="columna">
+            <h3>Done</h3>
+            <div class="lista-tareas"></div>
+            
+            <button class="btn-mostrar-form">+ Añade una tarjeta</button>
+            <div class="formulario" hidden>
+                <textarea placeholder="Introduce un título"></textarea>
+                <div class="acciones">
+                    <button class="btn-agregar">Añadir tarjeta</button>
+                    <span class="btn-cerrar">X</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
